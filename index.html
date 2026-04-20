@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hysys Consulting — Strategy &amp; Growth</title>
+
+  <!-- Google Fonts: Display + Body pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       Sticky top bar with logo, links, and CTA button.
+       JS class "scrolled" is added after 60px of scroll.
+  ============================================================ -->
+  <header class="nav-wrapper" id="navbar">
+    <nav class="nav-container">
+
+      <!-- Brand / Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">H</span>
+        <span class="logo-text">Hysys</span>
+      </a>
+
+      <!-- Desktop navigation links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"      class="nav-link">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#services"  class="nav-link">Services</a></li>
+        <li><a href="#testimonials" class="nav-link">Clients</a></li>
+        <li><a href="#contact"   class="nav-link nav-cta">Get in Touch</a></li>
+      </ul>
+
+      <!-- Hamburger toggle (mobile only) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+         Full-viewport landing section with headline, sub-copy,
+         dual CTA buttons, and a decorative image column.
+    ============================================================ -->
+    <section class="hero" id="home">
+
+      <!-- Left: textual content -->
+      <div class="hero-content">
+        <p class="hero-eyebrow">Strategy &amp; Growth Consulting</p>
+        <h1 class="hero-headline">
+          We turn<br />
+          <em>ambition</em><br />
+          into results.
+        </h1>
+        <p class="hero-body">
+          Hysys partners with forward-thinking businesses to unlock
+          sustainable growth, refine operations, and build brands that endure.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Our Services</a>
+          <a href="#contact"  class="btn btn-ghost">Start a Conversation</a>
+        </div>
+
+        <!-- Quick trust stats -->
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">340</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: image collage -->
+      <div class="hero-visual">
+        <!-- Primary photo -->
+        <div class="hero-img-main">
+          <img
+            src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=700&q=80"
+            alt="Business team in a modern office"
+          />
+        </div>
+        <!-- Floating accent card -->
+        <div class="hero-badge">
+          <span class="badge-icon">✦</span>
+          <span class="badge-text">Forbes Top 50<br />Consulting Firms</span>
+        </div>
+        <!-- Small secondary photo -->
+        <div class="hero-img-secondary">
+          <img
+            src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=400&q=80"
+            alt="Strategy whiteboard session"
+          />
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         ABOUT SECTION
+         Two-column layout: image left, copy right.
+         Includes a pull-quote and a list of differentiators.
+    ============================================================ -->
+    <section class="about section-padding" id="about">
+
+      <!-- Decorative section label -->
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">About Us</span>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Image column with overlapping accent box -->
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80"
+              alt="Hysys team meeting"
+            />
+          </div>
+          <!-- Gold accent card overlapping the image -->
+          <div class="about-accent-card">
+            <p class="accent-card-number">2012</p>
+            <p class="accent-card-label">Founded in Banglore</p>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-copy">
+          <h2 class="section-title">A firm built on<br /><em>trust &amp; expertise.</em></h2>
+          <p class="body-text">
+            Hysys was founded on a simple belief: great consulting is less about
+            frameworks and more about people. We embed ourselves in your
+            organisation, understand your unique challenges, and craft strategies
+            that are as actionable as they are ambitious.
+          </p>
+          <p class="body-text">
+            Our multidisciplinary team spans finance, operations, technology,
+            and brand — giving you integrated thinking rather than siloed advice.
+          </p>
+
+          <!-- Differentiator list -->
+          <ul class="about-list">
+            <li class="about-list-item">
+              <span class="list-icon">✦</span>
+              <span>Senior-led engagements — no bait-and-switch staffing</span>
+            </li>
+            <li class="about-list-item">
+              <span class="list-icon">✦</span>
+              <span>Outcome-based fee structures aligned to your success</span>
+            </li>
+            <li class="about-list-item">
+              <span class="list-icon">✦</span>
+              <span>Deep sector expertise across 14 industries</span>
+            </li>
+            <li class="about-list-item">
+              <span class="list-icon">✦</span>
+              <span>Ongoing post-engagement support, not just reports</span>
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary">Meet the Team</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SERVICES SECTION
+         Six service cards displayed in a responsive CSS Grid.
+    ============================================================ -->
+    <section class="services section-padding" id="services">
+
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">What We Do</span>
+      </div>
+
+      <div class="services-header">
+        <h2 class="section-title">Comprehensive<br /><em>consulting services.</em></h2>
+        <p class="services-intro body-text">
+          From high-level strategy to ground-level execution, we offer a full
+          spectrum of services designed to accelerate your business.
+        </p>
+      </div>
+
+      <!-- 6-card grid -->
+      <div class="services-grid">
+
+        <!-- Card 1 -->
+        <article class="service-card">
+          <div class="service-icon">01</div>
+          <h3 class="service-title">Business Strategy</h3>
+          <p class="service-desc">
+            Market analysis, competitive positioning, and long-range strategic
+            planning that charts a confident course forward.
+          </p>
+          <a href="#contact" class="service-link">Explore →</a>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card service-card--featured">
+          <div class="service-icon">02</div>
+          <h3 class="service-title">Financial Advisory</h3>
+          <p class="service-desc">
+            Capital structure optimisation, M&amp;A due diligence, and financial
+            modelling built for real-world decisions.
+          </p>
+          <a href="#contact" class="service-link">Explore →</a>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card">
+          <div class="service-icon">03</div>
+          <h3 class="service-title">Operations &amp; Process</h3>
+          <p class="service-desc">
+            Lean transformation, workflow redesign, and operational excellence
+            programmes that reduce cost and increase agility.
+          </p>
+          <a href="#contact" class="service-link">Explore →</a>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="service-card">
+          <div class="service-icon">04</div>
+          <h3 class="service-title">Digital Transformation</h3>
+          <p class="service-desc">
+            Technology roadmaps, digital-first business models, and change
+            management to make transformation stick.
+          </p>
+          <a href="#contact" class="service-link">Explore →</a>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="service-card service-card--featured">
+          <div class="service-icon">05</div>
+          <h3 class="service-title">Brand &amp; Marketing</h3>
+          <p class="service-desc">
+            Brand architecture, go-to-market strategy, and performance
+            marketing that converts awareness into revenue.
+          </p>
+          <a href="#contact" class="service-link">Explore →</a>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="service-card">
+          <div class="service-icon">06</div>
+          <h3 class="service-title">Leadership &amp; Talent</h3>
+          <p class="service-desc">
+            Executive coaching, succession planning, and organisational design
+            to build teams that scale.
+          </p>
+          <a href="#contact" class="service-link">Explore →</a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         TESTIMONIALS SECTION
+         Horizontal scrollable row of client quote cards.
+         Includes a client logo strip.
+    ============================================================ -->
+    <section class="testimonials section-padding" id="testimonials">
+
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">Client Stories</span>
+      </div>
+
+      <h2 class="section-title testimonials-title">
+        What our clients<br /><em>say about us.</em>
+      </h2>
+
+      <!-- Scrollable card row -->
+      <div class="testimonials-track">
+
+        <!-- Testimonial 1 -->
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Hysys's strategic guidance helped us triple revenue in 18 months.
+            Their team became a genuine extension of ours — rigorous, pragmatic,
+            and always ahead of the curve."
+          </p>
+          <footer class="testimonial-footer">
+            <img
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80"
+              alt="Sarah M."
+              class="testimonial-avatar"
+            />
+            <div>
+              <p class="testimonial-name">Emma Roa</p>
+              <p class="testimonial-role">CEO</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Testimonial 2 -->
+        <blockquote class="testimonial-card testimonial-card--dark">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "The financial restructuring programme Hysys designed saved us
+            $4.2M in the first year. Best investment we've ever made in
+            external expertise."
+          </p>
+          <footer class="testimonial-footer">
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80"
+              alt="James P."
+              class="testimonial-avatar"
+            />
+            <div>
+              <p class="testimonial-name">Farhan</p>
+              <p class="testimonial-role">CFO</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Testimonial 3 -->
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Our digital transformation could have been a disaster. Hysys
+            ensured every stakeholder was aligned, and our new platform
+            launched six weeks ahead of schedule."
+          </p>
+          <footer class="testimonial-footer">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&q=80"
+              alt="Priya R."
+              class="testimonial-avatar"
+            />
+            <div>
+              <p class="testimonial-name">Priya Rao</p>
+              <p class="testimonial-role">CTO, Luminary Retail</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Testimonial 4 -->
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Hysys rebuilt our brand from the ground up. The clarity and
+            consistency they brought to our messaging translated directly into
+            a 60% increase in qualified leads."
+          </p>
+          <footer class="testimonial-footer">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80"
+              alt="Marcus L."
+              class="testimonial-avatar"
+            />
+            <div>
+              <p class="testimonial-name">Marcus Lowe</p>
+              <p class="testimonial-role">CMO, Apex Capital</p>
+            </div>
+          </footer>
+        </blockquote>
+
+      </div><!-- /testimonials-track -->
+
+      <!-- Client logo strip -->
+      <div class="logo-strip">
+        <p class="logo-strip-label">Trusted by industry leaders</p>
+        <div class="logo-strip-row">
+          <span class="client-logo">NOVATEL</span>
+          <span class="client-logo">MERIDIAN</span>
+          <span class="client-logo">LUMINARY</span>
+          <span class="client-logo">APEX</span>
+          <span class="client-logo">VANTAGE</span>
+          <span class="client-logo">ORELIO</span>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT SECTION
+         Split layout: left info panel, right form.
+    ============================================================ -->
+    <section class="contact section-padding" id="contact">
+
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">Get in Touch</span>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: info + details -->
+        <div class="contact-info">
+          <h2 class="section-title">Let's build<br /><em>something great.</em></h2>
+          <p class="body-text">
+            Whether you have a specific challenge in mind or are simply
+            curious about what we can do together, we'd love to hear from you.
+          </p>
+
+          <ul class="contact-details">
+            <li class="contact-detail-item">
+              <span class="detail-icon">✉</span>
+              <div>
+                <p class="detail-label">Email</p>
+                <a href="mailto:hello@Hysys.co" class="detail-value">hello@Hysys.co</a>
+              </div>
+            </li>
+            <li class="contact-detail-item">
+              <span class="detail-icon">✆</span>
+              <div>
+                <p class="detail-label">Phone</p>
+                <a href="tel:+12125550100" class="detail-value">+1 (212) 555-0100</a>
+              </div>
+            </li>
+            <li class="contact-detail-item">
+              <span class="detail-icon">⌖</span>
+              <div>
+                <p class="detail-label">Office</p>
+                <p class="detail-value">350 Fifth Avenue, Banglore, 10118</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: contact form -->
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+
+            <!-- Name row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName" class="form-label">First Name</label>
+                <input type="text" id="firstName" name="firstName"
+                       class="form-input" placeholder="Haris" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName" class="form-label">Last Name</label>
+                <input type="text" id="lastName" name="lastName"
+                       class="form-input" placeholder="Khan" required />
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email"
+                     class="form-input" placeholder="haris@company.com" required />
+            </div>
+
+            <!-- Service interest -->
+            <div class="form-group">
+              <label for="service" class="form-label">I'm interested in…</label>
+              <select id="service" name="service" class="form-input form-select">
+                <option value="" disabled selected>Select a service</option>
+                <option value="strategy">Business Strategy</option>
+                <option value="finance">Financial Advisory</option>
+                <option value="operations">Operations &amp; Process</option>
+                <option value="digital">Digital Transformation</option>
+                <option value="brand">Brand &amp; Marketing</option>
+                <option value="talent">Leadership &amp; Talent</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea"
+                        rows="5" placeholder="Tell us about your project or challenge…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main><!-- /main -->
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-mark">H</span>
+          <span class="logo-text">Hysys</span>
+        </a>
+        <p class="footer-tagline">Strategy &amp; Growth Consulting</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Clients</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">© 2026 Hysys Consulting Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+       Handles: sticky nav style, hamburger menu toggle,
+       smooth scroll, form submission feedback.
+  ============================================================ -->
+  <script>
+    /* --- Sticky nav: add "scrolled" class after 60px --- */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* --- Hamburger menu toggle --- */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', open);
+      hamburger.classList.toggle('active', open);
+    });
+
+    /* --- Close mobile menu when a link is clicked --- */
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', false);
+      });
+    });
+
+    /* --- Smooth scroll for all anchor links --- */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    /* --- Contact form: simple submit feedback --- */
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Message Sent ✓';
+      btn.disabled = true;
+      btn.style.background = 'var(--gold)';
+      btn.style.color = 'var(--navy-dark)';
+    });
+
+    /* --- Scroll-reveal: add "visible" class when elements enter viewport --- */
+    const revealEls = document.querySelectorAll(
+      '.service-card, .testimonial-card, .about-grid, .contact-grid'
+    );
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
